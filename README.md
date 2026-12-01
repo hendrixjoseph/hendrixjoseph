@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [The face I chose to remember is never grey.](https://news.puppy-snuggles.com/144003986/the-face-i-chose-to-remember-is-never-grey)
-- [One of the happiest dogs I’ve ever had! Maggie, 2yrs](https://news.puppy-snuggles.com/132677942/one-of-the-happiest-dogs-ive-ever-had-maggie-2yrs)
-- [I never dreamt I&amp;#039;d grow up to be a professional animal collector, but here I am...killing it!](https://news.puppy-snuggles.com/129786996/i-never-dreamt-id-grow-up-to-be-a-professional-animal-collector-but-here-i-amkilling-it)
-- [It is such a privilege to have a dog as a friend 🩷](https://news.puppy-snuggles.com/129381065/it-is-such-a-privilege-to-have-a-dog-as-a-friend)
-- [Puppies Sleeping butt to butt](https://news.puppy-snuggles.com/128937229/puppies-sleeping-butt-to-butt)
+- [Friendship powered by treats and zoomies 🐶🫶🏻🤍](https://news.puppy-snuggles.com/123381240/friendship-powered-by-treats-and-zoomies)
+- [Sharing My Mom&amp;#039;s Dog Duck Because He&amp;#039;s Two Different Dogs Depending on the Season!](https://news.puppy-snuggles.com/120309196/sharing-my-moms-dog-duck-because-hes-two-different-dogs-depending-on-the-season)
+- [the “you really have to leave?” look from my dog &amp;gt;&amp;gt;&amp;gt;](https://news.puppy-snuggles.com/102201759/the-you-really-have-to-leave-look-from-my-dog)
+- [My girl survived cancer!](https://news.puppy-snuggles.com/67296896/my-girl-survived-cancer)
+- [Maco&amp;#039;s weekend mood.🐶](https://news.puppy-snuggles.com/43599236/macos-weekend-mood)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
