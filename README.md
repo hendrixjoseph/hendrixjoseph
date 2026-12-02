@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Friendship powered by treats and zoomies 🐶🫶🏻🤍](https://news.puppy-snuggles.com/123381240/friendship-powered-by-treats-and-zoomies)
-- [Sharing My Mom&amp;#039;s Dog Duck Because He&amp;#039;s Two Different Dogs Depending on the Season!](https://news.puppy-snuggles.com/120309196/sharing-my-moms-dog-duck-because-hes-two-different-dogs-depending-on-the-season)
-- [the “you really have to leave?” look from my dog &amp;gt;&amp;gt;&amp;gt;](https://news.puppy-snuggles.com/102201759/the-you-really-have-to-leave-look-from-my-dog)
-- [My girl survived cancer!](https://news.puppy-snuggles.com/67296896/my-girl-survived-cancer)
-- [Maco&amp;#039;s weekend mood.🐶](https://news.puppy-snuggles.com/43599236/macos-weekend-mood)
+- [This is complete and total happiness](https://news.puppy-snuggles.com/135517682/this-is-complete-and-total-happiness)
+- [Advice and help please .](https://news.puppy-snuggles.com/130488081/advice-and-help-please)
+- [My Daisy went into hospitalization last night for pancreatitis. Send her love and good thoughts 🌼 ❤️](https://news.puppy-snuggles.com/125782216/my-daisy-went-into-hospitalization-last-night-for-pancreatitis-send-her-love-and-good-thoughts)
+- [That tail about to get a speeding ticket](https://news.puppy-snuggles.com/108249243/that-tail-about-to-get-a-speeding-ticket)
+- [Our rescue dog Lottie seems to have settled in.](https://news.puppy-snuggles.com/99128648/our-rescue-dog-lottie-seems-to-have-settled-in)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
