@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [This is complete and total happiness](https://news.puppy-snuggles.com/135517682/this-is-complete-and-total-happiness)
-- [Advice and help please .](https://news.puppy-snuggles.com/130488081/advice-and-help-please)
-- [My Daisy went into hospitalization last night for pancreatitis. Send her love and good thoughts 🌼 ❤️](https://news.puppy-snuggles.com/125782216/my-daisy-went-into-hospitalization-last-night-for-pancreatitis-send-her-love-and-good-thoughts)
-- [That tail about to get a speeding ticket](https://news.puppy-snuggles.com/108249243/that-tail-about-to-get-a-speeding-ticket)
-- [Our rescue dog Lottie seems to have settled in.](https://news.puppy-snuggles.com/99128648/our-rescue-dog-lottie-seems-to-have-settled-in)
+- [Some of ours](https://news.puppy-snuggles.com/142881582/some-of-ours)
+- [It’s Hopper’s Birthday!](https://news.puppy-snuggles.com/140112955/its-hoppers-birthday)
+- [Content smile](https://news.puppy-snuggles.com/139791941/content-smile)
+- [R.I.P.](https://news.puppy-snuggles.com/135284400/rip)
+- [She&amp;#039;s still pretty at 16](https://news.puppy-snuggles.com/134988398/shes-still-pretty-at-16)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
