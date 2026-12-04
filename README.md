@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Some of ours](https://news.puppy-snuggles.com/142881582/some-of-ours)
-- [It’s Hopper’s Birthday!](https://news.puppy-snuggles.com/140112955/its-hoppers-birthday)
-- [Content smile](https://news.puppy-snuggles.com/139791941/content-smile)
-- [R.I.P.](https://news.puppy-snuggles.com/135284400/rip)
-- [She&amp;#039;s still pretty at 16](https://news.puppy-snuggles.com/134988398/shes-still-pretty-at-16)
+- [Golden + Chihuahua + Labrador equals](https://news.puppy-snuggles.com/142777905/golden-chihuahua-labrador-equals)
+- [Coolest pic I ever took](https://news.puppy-snuggles.com/136284477/coolest-pic-i-ever-took)
+- [Rest easy, Peaches. You were so loved, sweet girl.](https://news.puppy-snuggles.com/134817835/rest-easy-peaches-you-were-so-loved-sweet-girl)
+- [Nothing beats a hug from Pilot](https://news.puppy-snuggles.com/129618979/nothing-beats-a-hug-from-pilot)
+- [Rupert had a great birthday on the 29th May, can&amp;#039;t believe he&amp;#039;s 2 already ❤️🐾](https://news.puppy-snuggles.com/125888737/rupert-had-a-great-birthday-on-the-29th-may-cant-believe-hes-2-already)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
