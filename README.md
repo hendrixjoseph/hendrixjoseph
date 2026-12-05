@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Golden + Chihuahua + Labrador equals](https://news.puppy-snuggles.com/142777905/golden-chihuahua-labrador-equals)
-- [Coolest pic I ever took](https://news.puppy-snuggles.com/136284477/coolest-pic-i-ever-took)
-- [Rest easy, Peaches. You were so loved, sweet girl.](https://news.puppy-snuggles.com/134817835/rest-easy-peaches-you-were-so-loved-sweet-girl)
-- [Nothing beats a hug from Pilot](https://news.puppy-snuggles.com/129618979/nothing-beats-a-hug-from-pilot)
-- [Rupert had a great birthday on the 29th May, can&amp;#039;t believe he&amp;#039;s 2 already ❤️🐾](https://news.puppy-snuggles.com/125888737/rupert-had-a-great-birthday-on-the-29th-may-cant-believe-hes-2-already)
+- [Share your favorite photos of ur sleeping dog !](https://news.puppy-snuggles.com/143709592/share-your-favorite-photos-of-ur-sleeping-dog)
+- [Shark Warning Today at SF Crissy Field](https://news.puppy-snuggles.com/137106765/shark-warning-today-at-sf-crissy-field)
+- [Dolly](https://news.puppy-snuggles.com/134296398/dolly)
+- [Mike said that we didn’t have to go to the vet for vaccinations because rabies is a hoax](https://news.puppy-snuggles.com/134096938/mike-said-that-we-didnt-have-to-go-to-the-vet-for-vaccinations-because-rabies-is-a-hoax)
+- [lost my best buddy 5 months ago, still think of you every day Finn](https://news.puppy-snuggles.com/131311525/lost-my-best-buddy-5-months-ago-still-think-of-you-every-day-finn)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
