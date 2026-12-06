@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Share your favorite photos of ur sleeping dog !](https://news.puppy-snuggles.com/143709592/share-your-favorite-photos-of-ur-sleeping-dog)
-- [Shark Warning Today at SF Crissy Field](https://news.puppy-snuggles.com/137106765/shark-warning-today-at-sf-crissy-field)
-- [Dolly](https://news.puppy-snuggles.com/134296398/dolly)
-- [Mike said that we didn’t have to go to the vet for vaccinations because rabies is a hoax](https://news.puppy-snuggles.com/134096938/mike-said-that-we-didnt-have-to-go-to-the-vet-for-vaccinations-because-rabies-is-a-hoax)
-- [lost my best buddy 5 months ago, still think of you every day Finn](https://news.puppy-snuggles.com/131311525/lost-my-best-buddy-5-months-ago-still-think-of-you-every-day-finn)
+- [My Penny.](https://news.puppy-snuggles.com/143169093/my-penny)
+- [Level up](https://news.puppy-snuggles.com/140077271/level-up)
+- [Blep sleep](https://news.puppy-snuggles.com/133378780/blep-sleep)
+- [Siblings](https://news.puppy-snuggles.com/131244271/siblings)
+- [Father’s Day puppies!!](https://news.puppy-snuggles.com/127471991/fathers-day-puppies)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
