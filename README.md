@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [My Penny.](https://news.puppy-snuggles.com/143169093/my-penny)
-- [Level up](https://news.puppy-snuggles.com/140077271/level-up)
-- [Blep sleep](https://news.puppy-snuggles.com/133378780/blep-sleep)
-- [Siblings](https://news.puppy-snuggles.com/131244271/siblings)
-- [Father’s Day puppies!!](https://news.puppy-snuggles.com/127471991/fathers-day-puppies)
+- [Alba will always be with me ❤️🐶](https://news.puppy-snuggles.com/140623738/alba-will-always-be-with-me)
+- [The evolution of my dog over 14 years](https://news.puppy-snuggles.com/136284480/the-evolution-of-my-dog-over-14-years)
+- [Some pictures of my oldest Doberman Nara](https://news.puppy-snuggles.com/136120336/some-pictures-of-my-oldest-doberman-nara)
+- [The best lad in town 💚🙏🏻](https://news.puppy-snuggles.com/135678627/the-best-lad-in-town)
+- [Tug of war stick](https://news.puppy-snuggles.com/134694613/tug-of-war-stick)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
