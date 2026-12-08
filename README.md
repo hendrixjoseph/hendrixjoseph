@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Alba will always be with me ❤️🐶](https://news.puppy-snuggles.com/140623738/alba-will-always-be-with-me)
-- [The evolution of my dog over 14 years](https://news.puppy-snuggles.com/136284480/the-evolution-of-my-dog-over-14-years)
-- [Some pictures of my oldest Doberman Nara](https://news.puppy-snuggles.com/136120336/some-pictures-of-my-oldest-doberman-nara)
-- [The best lad in town 💚🙏🏻](https://news.puppy-snuggles.com/135678627/the-best-lad-in-town)
-- [Tug of war stick](https://news.puppy-snuggles.com/134694613/tug-of-war-stick)
+- [Just happy to be here!☀️🐶](https://news.puppy-snuggles.com/132987301/just-happy-to-be-here)
+- [Little Free Pup Stop](https://news.puppy-snuggles.com/128519013/little-free-pup-stop)
+- [Still miss my Philly](https://news.puppy-snuggles.com/127929825/still-miss-my-philly)
+- [R.I.P Linda](https://news.puppy-snuggles.com/125056169/rip-linda)
+- [Juniper changed forms like a Pokémon when she grew up.](https://news.puppy-snuggles.com/123625228/juniper-changed-forms-like-a-pokemon-when-she-grew-up)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
