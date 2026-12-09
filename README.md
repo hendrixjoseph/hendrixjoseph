@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Just happy to be here!☀️🐶](https://news.puppy-snuggles.com/132987301/just-happy-to-be-here)
-- [Little Free Pup Stop](https://news.puppy-snuggles.com/128519013/little-free-pup-stop)
-- [Still miss my Philly](https://news.puppy-snuggles.com/127929825/still-miss-my-philly)
-- [R.I.P Linda](https://news.puppy-snuggles.com/125056169/rip-linda)
-- [Juniper changed forms like a Pokémon when she grew up.](https://news.puppy-snuggles.com/123625228/juniper-changed-forms-like-a-pokemon-when-she-grew-up)
+- [Malia is almost 19 and I suspect this is our last trip. Greetings from Malta!](https://news.puppy-snuggles.com/147773105/malia-is-almost-19-and-i-suspect-this-is-our-last-trip-greetings-from-malta)
+- [Farewell Sancho](https://news.puppy-snuggles.com/147589422/farewell-sancho)
+- [🚨Guess who’s back, stealing hearts, flashing that million-dollar Rottie smile 🖤🤎](https://news.puppy-snuggles.com/146829011/guess-whos-back-stealing-hearts-flashing-that-million-dollar-rottie-smile)
+- [Update](https://news.puppy-snuggles.com/143024156/update)
+- [Just wanted to share this adorable picture of bathtime with Ghost 🥰](https://news.puppy-snuggles.com/136120339/just-wanted-to-share-this-adorable-picture-of-bathtime-with-ghost)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
