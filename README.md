@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Malia is almost 19 and I suspect this is our last trip. Greetings from Malta!](https://news.puppy-snuggles.com/147773105/malia-is-almost-19-and-i-suspect-this-is-our-last-trip-greetings-from-malta)
-- [Farewell Sancho](https://news.puppy-snuggles.com/147589422/farewell-sancho)
-- [🚨Guess who’s back, stealing hearts, flashing that million-dollar Rottie smile 🖤🤎](https://news.puppy-snuggles.com/146829011/guess-whos-back-stealing-hearts-flashing-that-million-dollar-rottie-smile)
-- [Update](https://news.puppy-snuggles.com/143024156/update)
-- [Just wanted to share this adorable picture of bathtime with Ghost 🥰](https://news.puppy-snuggles.com/136120339/just-wanted-to-share-this-adorable-picture-of-bathtime-with-ghost)
+- [If you can’t tell. I don’t get left alone often when I work from home.](https://news.puppy-snuggles.com/147147890/if-you-cant-tell-i-dont-get-left-alone-often-when-i-work-from-home)
+- [Happy to go see wildflowers](https://news.puppy-snuggles.com/146236489/happy-to-go-see-wildflowers)
+- [Caught Sugar during a wink!](https://news.puppy-snuggles.com/141938417/caught-sugar-during-a-wink)
+- [Friends from the Saturday Market 🐶 💙](https://news.puppy-snuggles.com/135098971/friends-from-the-saturday-market)
+- [Promoting Senior Doggos!!!](https://news.puppy-snuggles.com/134615783/promoting-senior-doggos)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
