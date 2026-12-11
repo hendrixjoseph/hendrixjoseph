@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [If you can’t tell. I don’t get left alone often when I work from home.](https://news.puppy-snuggles.com/147147890/if-you-cant-tell-i-dont-get-left-alone-often-when-i-work-from-home)
-- [Happy to go see wildflowers](https://news.puppy-snuggles.com/146236489/happy-to-go-see-wildflowers)
-- [Caught Sugar during a wink!](https://news.puppy-snuggles.com/141938417/caught-sugar-during-a-wink)
-- [Friends from the Saturday Market 🐶 💙](https://news.puppy-snuggles.com/135098971/friends-from-the-saturday-market)
-- [Promoting Senior Doggos!!!](https://news.puppy-snuggles.com/134615783/promoting-senior-doggos)
+- [Edith…our rescue saluki](https://news.puppy-snuggles.com/146012021/edithour-rescue-saluki)
+- [Our babies.](https://news.puppy-snuggles.com/135137113/our-babies)
+- [Crossed the Rainbow Bridge Yesterday](https://news.puppy-snuggles.com/132040002/crossed-the-rainbow-bridge-yesterday)
+- [Akimba turned 5!! 🥳🥳](https://news.puppy-snuggles.com/129580886/akimba-turned-5)
+- [My doggo](https://news.puppy-snuggles.com/120455233/my-doggo)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
