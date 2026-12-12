@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Edith…our rescue saluki](https://news.puppy-snuggles.com/146012021/edithour-rescue-saluki)
-- [Our babies.](https://news.puppy-snuggles.com/135137113/our-babies)
-- [Crossed the Rainbow Bridge Yesterday](https://news.puppy-snuggles.com/132040002/crossed-the-rainbow-bridge-yesterday)
-- [Akimba turned 5!! 🥳🥳](https://news.puppy-snuggles.com/129580886/akimba-turned-5)
-- [My doggo](https://news.puppy-snuggles.com/120455233/my-doggo)
+- [All In The Eyes.](https://news.puppy-snuggles.com/142675433/all-in-the-eyes)
+- [All he does is chill out but gets tired🥱](https://news.puppy-snuggles.com/139248597/all-he-does-is-chill-out-but-gets-tired)
+- [Beau &lpar;aka big head&rpar;.](https://news.puppy-snuggles.com/137919900/beau-aka-big-head)
+- [Pearl crossed the rainbow bridge today 🌈](https://news.puppy-snuggles.com/129196819/pearl-crossed-the-rainbow-bridge-today)
+- [This is my dog, he’s 10 years old and has grown quite big for a husky and have wondered is he really fully husky. what other dog breeds would he have mixed from his appearance](https://news.puppy-snuggles.com/128976862/this-is-my-dog-hes-10-years-old-and-has-grown-quite-big-for-a-husky-and-have-wondered-is-he-really-fully-husky-what-other-dog-breeds-would-he-have-mixed-from-his-appearance)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
