@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [All In The Eyes.](https://news.puppy-snuggles.com/142675433/all-in-the-eyes)
-- [All he does is chill out but gets tired🥱](https://news.puppy-snuggles.com/139248597/all-he-does-is-chill-out-but-gets-tired)
-- [Beau &lpar;aka big head&rpar;.](https://news.puppy-snuggles.com/137919900/beau-aka-big-head)
-- [Pearl crossed the rainbow bridge today 🌈](https://news.puppy-snuggles.com/129196819/pearl-crossed-the-rainbow-bridge-today)
-- [This is my dog, he’s 10 years old and has grown quite big for a husky and have wondered is he really fully husky. what other dog breeds would he have mixed from his appearance](https://news.puppy-snuggles.com/128976862/this-is-my-dog-hes-10-years-old-and-has-grown-quite-big-for-a-husky-and-have-wondered-is-he-really-fully-husky-what-other-dog-breeds-would-he-have-mixed-from-his-appearance)
+- [Einstein, my best friend of 17 years](https://news.puppy-snuggles.com/140623728/einstein-my-best-friend-of-17-years)
+- [Why? Why would you do this to me!?](https://news.puppy-snuggles.com/128288506/why-why-would-you-do-this-to-me)
+- [Bodhi then Vs now at 1 year old](https://news.puppy-snuggles.com/118526905/bodhi-then-vs-now-at-1-year-old)
+- [RIP Djay. He made it to 12 but didn&amp;#039;t wanna move out with us.](https://news.puppy-snuggles.com/116968768/rip-djay-he-made-it-to-12-but-didnt-wanna-move-out-with-us)
+- [I think my boy knows I&amp;#039;m dying.](https://news.puppy-snuggles.com/112793370/i-think-my-boy-knows-im-dying)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
