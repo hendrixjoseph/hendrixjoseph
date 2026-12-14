@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Einstein, my best friend of 17 years](https://news.puppy-snuggles.com/140623728/einstein-my-best-friend-of-17-years)
-- [Why? Why would you do this to me!?](https://news.puppy-snuggles.com/128288506/why-why-would-you-do-this-to-me)
-- [Bodhi then Vs now at 1 year old](https://news.puppy-snuggles.com/118526905/bodhi-then-vs-now-at-1-year-old)
-- [RIP Djay. He made it to 12 but didn&amp;#039;t wanna move out with us.](https://news.puppy-snuggles.com/116968768/rip-djay-he-made-it-to-12-but-didnt-wanna-move-out-with-us)
-- [I think my boy knows I&amp;#039;m dying.](https://news.puppy-snuggles.com/112793370/i-think-my-boy-knows-im-dying)
+- [Poor Buster has to have an inhaler everyday now](https://news.puppy-snuggles.com/145204995/poor-buster-has-to-have-an-inhaler-everyday-now)
+- [Athena Apollo Astrid playing](https://news.puppy-snuggles.com/134944602/athena-apollo-astrid-playing)
+- [My handsome boy and his frosted grin this past winter!](https://news.puppy-snuggles.com/125713645/my-handsome-boy-and-his-frosted-grin-this-past-winter)
+- [Crap news for a Friday for my bud. Masses on spleen and liver, 10 y/o](https://news.puppy-snuggles.com/113517202/crap-news-for-a-friday-for-my-bud-masses-on-spleen-and-liver-10-yo)
+- [Happy Pearl](https://news.puppy-snuggles.com/88752108/happy-pearl)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
