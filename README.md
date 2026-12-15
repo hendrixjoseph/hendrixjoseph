@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Poor Buster has to have an inhaler everyday now](https://news.puppy-snuggles.com/145204995/poor-buster-has-to-have-an-inhaler-everyday-now)
-- [Athena Apollo Astrid playing](https://news.puppy-snuggles.com/134944602/athena-apollo-astrid-playing)
-- [My handsome boy and his frosted grin this past winter!](https://news.puppy-snuggles.com/125713645/my-handsome-boy-and-his-frosted-grin-this-past-winter)
-- [Crap news for a Friday for my bud. Masses on spleen and liver, 10 y/o](https://news.puppy-snuggles.com/113517202/crap-news-for-a-friday-for-my-bud-masses-on-spleen-and-liver-10-yo)
-- [Happy Pearl](https://news.puppy-snuggles.com/88752108/happy-pearl)
+- [Evening walk](https://news.puppy-snuggles.com/140041005/evening-walk)
+- [Enrichment?](https://news.puppy-snuggles.com/139970764/enrichment)
+- [Beagles failed to have the puppies aligned for an Instagram perfect picture.](https://news.puppy-snuggles.com/132243467/beagles-failed-to-have-the-puppies-aligned-for-an-instagram-perfect-picture)
+- [Just showing off his garden](https://news.puppy-snuggles.com/129744556/just-showing-off-his-garden)
+- [My little turd blossom has been doing this since he was 4 months old. Is this normal pug puppy behavior or is he just deeply weird?](https://news.puppy-snuggles.com/128212695/my-little-turd-blossom-has-been-doing-this-since-he-was-4-months-old-is-this-normal-pug-puppy-behavior-or-is-he-just-deeply-weird)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
