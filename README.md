@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Evening walk](https://news.puppy-snuggles.com/140041005/evening-walk)
-- [Enrichment?](https://news.puppy-snuggles.com/139970764/enrichment)
-- [Beagles failed to have the puppies aligned for an Instagram perfect picture.](https://news.puppy-snuggles.com/132243467/beagles-failed-to-have-the-puppies-aligned-for-an-instagram-perfect-picture)
-- [Just showing off his garden](https://news.puppy-snuggles.com/129744556/just-showing-off-his-garden)
-- [My little turd blossom has been doing this since he was 4 months old. Is this normal pug puppy behavior or is he just deeply weird?](https://news.puppy-snuggles.com/128212695/my-little-turd-blossom-has-been-doing-this-since-he-was-4-months-old-is-this-normal-pug-puppy-behavior-or-is-he-just-deeply-weird)
+- [Brought his bestie to ask for playtime🐶](https://news.puppy-snuggles.com/146934258/brought-his-bestie-to-ask-for-playtime)
+- [He may be a senior, but Porkchop still gets the zoomies! 🍂](https://news.puppy-snuggles.com/146124223/he-may-be-a-senior-but-porkchop-still-gets-the-zoomies)
+- [Show me your dog&amp;#039;s sleeping positions](https://news.puppy-snuggles.com/144636341/show-me-your-dogs-sleeping-positions)
+- [Friday vibes](https://news.puppy-snuggles.com/140112960/friday-vibes)
+- [She&amp;#039;s 14, and she can still shrimp with the best of them](https://news.puppy-snuggles.com/139471644/shes-14-and-she-can-still-shrimp-with-the-best-of-them)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
