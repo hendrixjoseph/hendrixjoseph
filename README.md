@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Brought his bestie to ask for playtime🐶](https://news.puppy-snuggles.com/146934258/brought-his-bestie-to-ask-for-playtime)
-- [He may be a senior, but Porkchop still gets the zoomies! 🍂](https://news.puppy-snuggles.com/146124223/he-may-be-a-senior-but-porkchop-still-gets-the-zoomies)
-- [Show me your dog&amp;#039;s sleeping positions](https://news.puppy-snuggles.com/144636341/show-me-your-dogs-sleeping-positions)
-- [Friday vibes](https://news.puppy-snuggles.com/140112960/friday-vibes)
-- [She&amp;#039;s 14, and she can still shrimp with the best of them](https://news.puppy-snuggles.com/139471644/shes-14-and-she-can-still-shrimp-with-the-best-of-them)
+- [The face I chose to remember is never grey.](https://news.puppy-snuggles.com/144003986/the-face-i-chose-to-remember-is-never-grey)
+- [Do I get a second dog!l?](https://news.puppy-snuggles.com/139935656/do-i-get-a-second-dogl)
+- [Cooldown after an early run](https://news.puppy-snuggles.com/135477736/cooldown-after-an-early-run)
+- [Cute puppy video ❤️](https://news.puppy-snuggles.com/133938906/cute-puppy-video)
+- [Jack died today. He was a shit dog, but a good boy 💔](https://news.puppy-snuggles.com/133691078/jack-died-today-he-was-a-shit-dog-but-a-good-boy)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
