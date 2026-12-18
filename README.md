@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [The face I chose to remember is never grey.](https://news.puppy-snuggles.com/144003986/the-face-i-chose-to-remember-is-never-grey)
-- [Do I get a second dog!l?](https://news.puppy-snuggles.com/139935656/do-i-get-a-second-dogl)
-- [Cooldown after an early run](https://news.puppy-snuggles.com/135477736/cooldown-after-an-early-run)
-- [Cute puppy video ❤️](https://news.puppy-snuggles.com/133938906/cute-puppy-video)
-- [Jack died today. He was a shit dog, but a good boy 💔](https://news.puppy-snuggles.com/133691078/jack-died-today-he-was-a-shit-dog-but-a-good-boy)
+- [I can&amp;#039;t get over how cute this little goofball is](https://news.puppy-snuggles.com/147514299/i-cant-get-over-how-cute-this-little-goofball-is)
+- [Beautiful Remi](https://news.puppy-snuggles.com/146970778/beautiful-remi)
+- [He’s extra wrinkly in the mornings](https://news.puppy-snuggles.com/146792192/hes-extra-wrinkly-in-the-mornings)
+- [Why does my dog dance every time I bring him food?](https://news.puppy-snuggles.com/144041175/why-does-my-dog-dance-every-time-i-bring-him-food)
+- [Eddie Spaghetti is ready for the fall season](https://news.puppy-snuggles.com/139686171/eddie-spaghetti-is-ready-for-the-fall-season)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
