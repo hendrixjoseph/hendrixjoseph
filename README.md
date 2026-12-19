@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [I can&amp;#039;t get over how cute this little goofball is](https://news.puppy-snuggles.com/147514299/i-cant-get-over-how-cute-this-little-goofball-is)
-- [Beautiful Remi](https://news.puppy-snuggles.com/146970778/beautiful-remi)
-- [He’s extra wrinkly in the mornings](https://news.puppy-snuggles.com/146792192/hes-extra-wrinkly-in-the-mornings)
-- [Why does my dog dance every time I bring him food?](https://news.puppy-snuggles.com/144041175/why-does-my-dog-dance-every-time-i-bring-him-food)
-- [Eddie Spaghetti is ready for the fall season](https://news.puppy-snuggles.com/139686171/eddie-spaghetti-is-ready-for-the-fall-season)
+- [Isn’t this cute?](https://news.puppy-snuggles.com/145828800/isnt-this-cute)
+- [Steve went camping.](https://news.puppy-snuggles.com/143859232/steve-went-camping)
+- [Please wish my dog Ronaldo a late happy birthday](https://news.puppy-snuggles.com/140732020/please-wish-my-dog-ronaldo-a-late-happy-birthday)
+- [Wanted to share a few pictures of our girls. I just love them so much 🥰](https://news.puppy-snuggles.com/139862235/wanted-to-share-a-few-pictures-of-our-girls-i-just-love-them-so-much)
+- [Show me your dogs sleeping as if they work 2 jobs](https://news.puppy-snuggles.com/136364569/show-me-your-dogs-sleeping-as-if-they-work-2-jobs)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
