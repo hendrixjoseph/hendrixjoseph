@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Isn’t this cute?](https://news.puppy-snuggles.com/145828800/isnt-this-cute)
-- [Steve went camping.](https://news.puppy-snuggles.com/143859232/steve-went-camping)
-- [Please wish my dog Ronaldo a late happy birthday](https://news.puppy-snuggles.com/140732020/please-wish-my-dog-ronaldo-a-late-happy-birthday)
-- [Wanted to share a few pictures of our girls. I just love them so much 🥰](https://news.puppy-snuggles.com/139862235/wanted-to-share-a-few-pictures-of-our-girls-i-just-love-them-so-much)
-- [Show me your dogs sleeping as if they work 2 jobs](https://news.puppy-snuggles.com/136364569/show-me-your-dogs-sleeping-as-if-they-work-2-jobs)
+- [They both sat still for half a minute so I could snap a pic](https://news.puppy-snuggles.com/147773117/they-both-sat-still-for-half-a-minute-so-i-could-snap-a-pic)
+- [Happy birthday Comet! 6 years with our gorgeous baby girl](https://news.puppy-snuggles.com/143407828/happy-birthday-comet-6-years-with-our-gorgeous-baby-girl)
+- [Ziggy](https://news.puppy-snuggles.com/143024162/ziggy)
+- [My pretty baby turned 12!!!](https://news.puppy-snuggles.com/142918528/my-pretty-baby-turned-12)
+- [He actually understands](https://news.puppy-snuggles.com/140377195/he-actually-understands)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
