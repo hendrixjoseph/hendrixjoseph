@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [They both sat still for half a minute so I could snap a pic](https://news.puppy-snuggles.com/147773117/they-both-sat-still-for-half-a-minute-so-i-could-snap-a-pic)
-- [Happy birthday Comet! 6 years with our gorgeous baby girl](https://news.puppy-snuggles.com/143407828/happy-birthday-comet-6-years-with-our-gorgeous-baby-girl)
-- [Ziggy](https://news.puppy-snuggles.com/143024162/ziggy)
-- [My pretty baby turned 12!!!](https://news.puppy-snuggles.com/142918528/my-pretty-baby-turned-12)
-- [He actually understands](https://news.puppy-snuggles.com/140377195/he-actually-understands)
+- [This chubby nugget.](https://news.puppy-snuggles.com/141150682/this-chubby-nugget)
+- [After tennis ball chasing.](https://news.puppy-snuggles.com/135806226/after-tennis-ball-chasing)
+- [Loves a scratch](https://news.puppy-snuggles.com/131616952/loves-a-scratch)
+- [YSK: The farmers dog &lpar; dog food&rpar; is not actually high quality and is currently getting a class action lawsuit for being bad for dogs](https://news.puppy-snuggles.com/131210888/ysk-the-farmers-dog-dog-food-is-not-actually-high-quality-and-is-currently-getting-a-class-action-lawsuit-for-being-bad-for-dogs)
+- [Pls wish him a happy birthday](https://news.puppy-snuggles.com/129786992/pls-wish-him-a-happy-birthday)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
