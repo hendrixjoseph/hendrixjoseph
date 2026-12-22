@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [This chubby nugget.](https://news.puppy-snuggles.com/141150682/this-chubby-nugget)
-- [After tennis ball chasing.](https://news.puppy-snuggles.com/135806226/after-tennis-ball-chasing)
-- [Loves a scratch](https://news.puppy-snuggles.com/131616952/loves-a-scratch)
-- [YSK: The farmers dog &lpar; dog food&rpar; is not actually high quality and is currently getting a class action lawsuit for being bad for dogs](https://news.puppy-snuggles.com/131210888/ysk-the-farmers-dog-dog-food-is-not-actually-high-quality-and-is-currently-getting-a-class-action-lawsuit-for-being-bad-for-dogs)
-- [Pls wish him a happy birthday](https://news.puppy-snuggles.com/129786992/pls-wish-him-a-happy-birthday)
+- [What kind of dog is this?](https://news.puppy-snuggles.com/145653649/what-kind-of-dog-is-this)
+- [Hectors Cheeky Little Smirk](https://news.puppy-snuggles.com/134577943/hectors-cheeky-little-smirk)
+- [Lola is loving her trim with all this heat.](https://news.puppy-snuggles.com/134215642/lola-is-loving-her-trim-with-all-this-heat)
+- [Just here to show you my cute dogs.](https://news.puppy-snuggles.com/130488078/just-here-to-show-you-my-cute-dogs)
+- [Ruby is 14](https://news.puppy-snuggles.com/128136557/ruby-is-14)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
