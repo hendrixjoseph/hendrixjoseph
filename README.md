@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [What kind of dog is this?](https://news.puppy-snuggles.com/145653649/what-kind-of-dog-is-this)
-- [Hectors Cheeky Little Smirk](https://news.puppy-snuggles.com/134577943/hectors-cheeky-little-smirk)
-- [Lola is loving her trim with all this heat.](https://news.puppy-snuggles.com/134215642/lola-is-loving-her-trim-with-all-this-heat)
-- [Just here to show you my cute dogs.](https://news.puppy-snuggles.com/130488078/just-here-to-show-you-my-cute-dogs)
-- [Ruby is 14](https://news.puppy-snuggles.com/128136557/ruby-is-14)
+- [Does anyone else have an area dedicated to their deceased dogs?](https://news.puppy-snuggles.com/139066400/does-anyone-else-have-an-area-dedicated-to-their-deceased-dogs)
+- [Trim the neckbeard or leave it?](https://news.puppy-snuggles.com/126164381/trim-the-neckbeard-or-leave-it)
+- [Dogs at play are the best! 🩵](https://news.puppy-snuggles.com/124521859/dogs-at-play-are-the-best)
+- [Such rage.. so angry.. much growly.. oh wait this is how she plays lol](https://news.puppy-snuggles.com/108821164/such-rage-so-angry-much-growly-oh-wait-this-is-how-she-plays-lol)
+- [Tavi’Ka loves belly rubs &lpar;9wks old&rpar; 🐾](https://news.puppy-snuggles.com/106978755/tavika-loves-belly-rubs-9wks-old)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
