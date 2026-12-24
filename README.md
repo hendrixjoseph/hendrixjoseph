@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Does anyone else have an area dedicated to their deceased dogs?](https://news.puppy-snuggles.com/139066400/does-anyone-else-have-an-area-dedicated-to-their-deceased-dogs)
-- [Trim the neckbeard or leave it?](https://news.puppy-snuggles.com/126164381/trim-the-neckbeard-or-leave-it)
-- [Dogs at play are the best! 🩵](https://news.puppy-snuggles.com/124521859/dogs-at-play-are-the-best)
-- [Such rage.. so angry.. much growly.. oh wait this is how she plays lol](https://news.puppy-snuggles.com/108821164/such-rage-so-angry-much-growly-oh-wait-this-is-how-she-plays-lol)
-- [Tavi’Ka loves belly rubs &lpar;9wks old&rpar; 🐾](https://news.puppy-snuggles.com/106978755/tavika-loves-belly-rubs-9wks-old)
+- [Give my boy Harley some love! He turns 91 in human years today!](https://news.puppy-snuggles.com/143245285/give-my-boy-harley-some-love-he-turns-91-in-human-years-today)
+- [Today, 2 hours ago, my 21 year old &lpar;22 next week&rpar; dog, Lika, was euthanized. Im 22, we grew up together, i just want people to know she existed and how much of a good girl she was.](https://news.puppy-snuggles.com/140517620/today-2-hours-ago-my-21-year-old-22-next-week-dog-lika-was-euthanized-im-22-we-grew-up-together-i-just-want-people-to-know-she-existed-and-how-much-of-a-good-girl-she-was)
+- [So, we have this dope window film. What yall think of Whibley in the light?](https://news.puppy-snuggles.com/140517629/so-we-have-this-dope-window-film-what-yall-think-of-whibley-in-the-light)
+- [Missy 10 years old!](https://news.puppy-snuggles.com/135517684/missy-10-years-old)
+- [I keep them clean every time](https://news.puppy-snuggles.com/135359575/i-keep-them-clean-every-time)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
