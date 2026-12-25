@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Give my boy Harley some love! He turns 91 in human years today!](https://news.puppy-snuggles.com/143245285/give-my-boy-harley-some-love-he-turns-91-in-human-years-today)
-- [Today, 2 hours ago, my 21 year old &lpar;22 next week&rpar; dog, Lika, was euthanized. Im 22, we grew up together, i just want people to know she existed and how much of a good girl she was.](https://news.puppy-snuggles.com/140517620/today-2-hours-ago-my-21-year-old-22-next-week-dog-lika-was-euthanized-im-22-we-grew-up-together-i-just-want-people-to-know-she-existed-and-how-much-of-a-good-girl-she-was)
-- [So, we have this dope window film. What yall think of Whibley in the light?](https://news.puppy-snuggles.com/140517629/so-we-have-this-dope-window-film-what-yall-think-of-whibley-in-the-light)
-- [Missy 10 years old!](https://news.puppy-snuggles.com/135517684/missy-10-years-old)
-- [I keep them clean every time](https://news.puppy-snuggles.com/135359575/i-keep-them-clean-every-time)
+- [The cold mornings bring out the doggo babushkas in our house](https://news.puppy-snuggles.com/143564097/the-cold-mornings-bring-out-the-doggo-babushkas-in-our-house)
+- [Nap time, mommy.](https://news.puppy-snuggles.com/135438631/nap-time-mommy)
+- [Don’t have a cow, man](https://news.puppy-snuggles.com/134457426/dont-have-a-cow-man)
+- [Happy girl 💓](https://news.puppy-snuggles.com/134177764/happy-girl)
+- [Cute puppy 🥰](https://news.puppy-snuggles.com/133938907/cute-puppy)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
