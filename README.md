@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [The cold mornings bring out the doggo babushkas in our house](https://news.puppy-snuggles.com/143564097/the-cold-mornings-bring-out-the-doggo-babushkas-in-our-house)
-- [Nap time, mommy.](https://news.puppy-snuggles.com/135438631/nap-time-mommy)
-- [Don’t have a cow, man](https://news.puppy-snuggles.com/134457426/dont-have-a-cow-man)
-- [Happy girl 💓](https://news.puppy-snuggles.com/134177764/happy-girl)
-- [Cute puppy 🥰](https://news.puppy-snuggles.com/133938907/cute-puppy)
+- [it&amp;#039;s goose&amp;#039;s 5th gotcha day today!!! 🎉🎉🎉](https://news.puppy-snuggles.com/143600628/its-gooses-5th-gotcha-day-today)
+- [My Penny.](https://news.puppy-snuggles.com/143169093/my-penny)
+- [The prettiest girl ✨](https://news.puppy-snuggles.com/135477740/the-prettiest-girl)
+- [Ball of fluff on the couch](https://news.puppy-snuggles.com/132474130/ball-of-fluff-on-the-couch)
+- [Meet Hubert. He is 6 months old.](https://news.puppy-snuggles.com/128554942/meet-hubert-he-is-6-months-old)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
