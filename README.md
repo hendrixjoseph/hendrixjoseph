@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [it&amp;#039;s goose&amp;#039;s 5th gotcha day today!!! 🎉🎉🎉](https://news.puppy-snuggles.com/143600628/its-gooses-5th-gotcha-day-today)
-- [My Penny.](https://news.puppy-snuggles.com/143169093/my-penny)
-- [The prettiest girl ✨](https://news.puppy-snuggles.com/135477740/the-prettiest-girl)
-- [Ball of fluff on the couch](https://news.puppy-snuggles.com/132474130/ball-of-fluff-on-the-couch)
-- [Meet Hubert. He is 6 months old.](https://news.puppy-snuggles.com/128554942/meet-hubert-he-is-6-months-old)
+- [Stuart’s stopping by to say hi again!](https://news.puppy-snuggles.com/144845278/stuarts-stopping-by-to-say-hi-again)
+- [Willow soaking up the ☀️](https://news.puppy-snuggles.com/144451919/willow-soaking-up-the)
+- [The duality of a dobbie](https://news.puppy-snuggles.com/144041178/the-duality-of-a-dobbie)
+- [My little cuddlemonster passed away](https://news.puppy-snuggles.com/143782804/my-little-cuddlemonster-passed-away)
+- [Borzoi by me. Which ones do you like?](https://news.puppy-snuggles.com/143709583/borzoi-by-me-which-ones-do-you-like)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
