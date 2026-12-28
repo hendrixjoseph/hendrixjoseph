@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Stuart’s stopping by to say hi again!](https://news.puppy-snuggles.com/144845278/stuarts-stopping-by-to-say-hi-again)
-- [Willow soaking up the ☀️](https://news.puppy-snuggles.com/144451919/willow-soaking-up-the)
-- [The duality of a dobbie](https://news.puppy-snuggles.com/144041178/the-duality-of-a-dobbie)
-- [My little cuddlemonster passed away](https://news.puppy-snuggles.com/143782804/my-little-cuddlemonster-passed-away)
-- [Borzoi by me. Which ones do you like?](https://news.puppy-snuggles.com/143709583/borzoi-by-me-which-ones-do-you-like)
+- [Ava](https://news.puppy-snuggles.com/137063492/ava)
+- [10 years with my best friend](https://news.puppy-snuggles.com/132609284/10-years-with-my-best-friend)
+- [Pearl](https://news.puppy-snuggles.com/132040008/pearl)
+- [The eyes have it.](https://news.puppy-snuggles.com/126991890/the-eyes-have-it)
+- [I drew my dad’s dog as a gift for Father’s Day. Now I only have to frame it](https://news.puppy-snuggles.com/125335977/i-drew-my-dads-dog-as-a-gift-for-fathers-day-now-i-only-have-to-frame-it)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
