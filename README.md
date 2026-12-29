@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Ava](https://news.puppy-snuggles.com/137063492/ava)
-- [10 years with my best friend](https://news.puppy-snuggles.com/132609284/10-years-with-my-best-friend)
-- [Pearl](https://news.puppy-snuggles.com/132040008/pearl)
-- [The eyes have it.](https://news.puppy-snuggles.com/126991890/the-eyes-have-it)
-- [I drew my dad’s dog as a gift for Father’s Day. Now I only have to frame it](https://news.puppy-snuggles.com/125335977/i-drew-my-dads-dog-as-a-gift-for-fathers-day-now-i-only-have-to-frame-it)
+- [Pumpkin weenie!](https://news.puppy-snuggles.com/145062405/pumpkin-weenie)
+- [Today is my girl Star’s 5th birthday so I wanted to share some of my favorite pictures of her from the last year 🎉](https://news.puppy-snuggles.com/133492474/today-is-my-girl-stars-5th-birthday-so-i-wanted-to-share-some-of-my-favorite-pictures-of-her-from-the-last-year)
+- [He&amp;#039;s so perfect](https://news.puppy-snuggles.com/133263616/hes-so-perfect)
+- [My first rescue baby.](https://news.puppy-snuggles.com/132609286/my-first-rescue-baby)
+- [Pilot finds out we’ve eaten all of the dinner &lpar;a modern tragedy&rpar;](https://news.puppy-snuggles.com/129500414/pilot-finds-out-weve-eaten-all-of-the-dinner-a-modern-tragedy)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
