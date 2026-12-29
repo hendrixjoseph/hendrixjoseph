@@ -38,11 +38,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## My Last Five Blog Posts
 
 <!-- JOEHXBLOG:START -->
+- [Why is There Hair Inside My Controller? My Thoughts on Changing my Playstation 3 Controller Batteries](https://www.joehxblog.com/why-is-there-hair-inside-my-controller-my-thoughts-on-changing-my-playstation-3-controller-batteries/)
 - [Secure QR Reader &lpar;Android App&rpar;](https://www.joehxblog.com/secure-qr-reader-android-app/)
 - [Repairing My Two-Month-Old Shoe](https://www.joehxblog.com/repairing-my-two-month-old-shoe/)
 - [It&#39;s All Metaphors](https://www.joehxblog.com/its-all-metaphors/)
 - [Will Our Kids&#39; 529 Be Enough?](https://www.joehxblog.com/will-our-kids-529-be-enough/)
-- [De Optimization Techniques](https://www.joehxblog.com/de-optimization-techniques/)
 <!-- JOEHXBLOG:END -->
 
 ## The Last Five Blog Posts on [Joe 4 Huber Heights](https://www.joe4huberheights.com/)
