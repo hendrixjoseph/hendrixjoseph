@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Pumpkin weenie!](https://news.puppy-snuggles.com/145062405/pumpkin-weenie)
-- [Today is my girl Star’s 5th birthday so I wanted to share some of my favorite pictures of her from the last year 🎉](https://news.puppy-snuggles.com/133492474/today-is-my-girl-stars-5th-birthday-so-i-wanted-to-share-some-of-my-favorite-pictures-of-her-from-the-last-year)
-- [He&amp;#039;s so perfect](https://news.puppy-snuggles.com/133263616/hes-so-perfect)
-- [My first rescue baby.](https://news.puppy-snuggles.com/132609286/my-first-rescue-baby)
-- [Pilot finds out we’ve eaten all of the dinner &lpar;a modern tragedy&rpar;](https://news.puppy-snuggles.com/129500414/pilot-finds-out-weve-eaten-all-of-the-dinner-a-modern-tragedy)
+- [He was so mad at his feet for attacking him 🤭](https://news.puppy-snuggles.com/143407833/he-was-so-mad-at-his-feet-for-attacking-him)
+- [A friend sent me a picture of his dog, so naturally, I had to send him this masterpiece back.](https://news.puppy-snuggles.com/135098967/a-friend-sent-me-a-picture-of-his-dog-so-naturally-i-had-to-send-him-this-masterpiece-back)
+- [Bernie’s auditioning for Fiddler on the Roof](https://news.puppy-snuggles.com/135062376/bernies-auditioning-for-fiddler-on-the-roof)
+- [Ben and Daniel being watchful, they’ve apparently heard something.](https://news.puppy-snuggles.com/134296396/ben-and-daniel-being-watchful-theyve-apparently-heard-something)
+- [So now I have 3 dogs, for now.](https://news.puppy-snuggles.com/129956755/so-now-i-have-3-dogs-for-now)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
