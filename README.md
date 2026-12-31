@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [He was so mad at his feet for attacking him 🤭](https://news.puppy-snuggles.com/143407833/he-was-so-mad-at-his-feet-for-attacking-him)
-- [A friend sent me a picture of his dog, so naturally, I had to send him this masterpiece back.](https://news.puppy-snuggles.com/135098967/a-friend-sent-me-a-picture-of-his-dog-so-naturally-i-had-to-send-him-this-masterpiece-back)
-- [Bernie’s auditioning for Fiddler on the Roof](https://news.puppy-snuggles.com/135062376/bernies-auditioning-for-fiddler-on-the-roof)
-- [Ben and Daniel being watchful, they’ve apparently heard something.](https://news.puppy-snuggles.com/134296396/ben-and-daniel-being-watchful-theyve-apparently-heard-something)
-- [So now I have 3 dogs, for now.](https://news.puppy-snuggles.com/129956755/so-now-i-have-3-dogs-for-now)
+- [Timmy has had a busy August full of adventures, play dates and love. This is what rescue &amp;#039;happy endings&amp;#039; look like ❤️🐾](https://news.puppy-snuggles.com/136284473/timmy-has-had-a-busy-august-full-of-adventures-play-dates-and-love-this-is-what-rescue-happy-endings-look-like)
+- [He&amp;#039;s a people person 🐾](https://news.puppy-snuggles.com/135941974/hes-a-people-person)
+- [My 6 Year Old Goof, Winter](https://news.puppy-snuggles.com/135025261/my-6-year-old-goof-winter)
+- [Pure happiness looks like this! Always enjoying outdoor time 🥰🐾](https://news.puppy-snuggles.com/132243474/pure-happiness-looks-like-this-always-enjoying-outdoor-time)
+- [My little doofus at 2 months and now at 8 months](https://news.puppy-snuggles.com/132040003/my-little-doofus-at-2-months-and-now-at-8-months)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
