@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Timmy has had a busy August full of adventures, play dates and love. This is what rescue &amp;#039;happy endings&amp;#039; look like ❤️🐾](https://news.puppy-snuggles.com/136284473/timmy-has-had-a-busy-august-full-of-adventures-play-dates-and-love-this-is-what-rescue-happy-endings-look-like)
-- [He&amp;#039;s a people person 🐾](https://news.puppy-snuggles.com/135941974/hes-a-people-person)
-- [My 6 Year Old Goof, Winter](https://news.puppy-snuggles.com/135025261/my-6-year-old-goof-winter)
-- [Pure happiness looks like this! Always enjoying outdoor time 🥰🐾](https://news.puppy-snuggles.com/132243474/pure-happiness-looks-like-this-always-enjoying-outdoor-time)
-- [My little doofus at 2 months and now at 8 months](https://news.puppy-snuggles.com/132040003/my-little-doofus-at-2-months-and-now-at-8-months)
+- [Me and Bonnie backpack buddies](https://news.puppy-snuggles.com/133341215/me-and-bonnie-backpack-buddies)
+- [Rest easy, my lovey](https://news.puppy-snuggles.com/130046517/rest-easy-my-lovey)
+- [First Rescue](https://news.puppy-snuggles.com/127862927/first-rescue)
+- [They get so incredibly happy whenever they get to ride in their bags](https://news.puppy-snuggles.com/127635257/they-get-so-incredibly-happy-whenever-they-get-to-ride-in-their-bags)
+- [My grandparents’ new dog, Josie](https://news.puppy-snuggles.com/127369567/my-grandparents-new-dog-josie)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
