@@ -68,11 +68,11 @@ If you want to contact me, the best way is to shoot a message to me via [my Face
 ## The Last Five News Posts on [Puppy Snuggles News](https://news.puppy-snuggles.com/)
 
 <!-- PUPPY-SNUGGLES-NEWS:START -->
-- [Me and Bonnie backpack buddies](https://news.puppy-snuggles.com/133341215/me-and-bonnie-backpack-buddies)
-- [Rest easy, my lovey](https://news.puppy-snuggles.com/130046517/rest-easy-my-lovey)
-- [First Rescue](https://news.puppy-snuggles.com/127862927/first-rescue)
-- [They get so incredibly happy whenever they get to ride in their bags](https://news.puppy-snuggles.com/127635257/they-get-so-incredibly-happy-whenever-they-get-to-ride-in-their-bags)
-- [My grandparents’ new dog, Josie](https://news.puppy-snuggles.com/127369567/my-grandparents-new-dog-josie)
+- [Hambone&amp;#039;s 12th Birthday](https://news.puppy-snuggles.com/143205989/hambones-12th-birthday)
+- [Yankee wants every dog to have a great National Dog Day!](https://news.puppy-snuggles.com/135438626/yankee-wants-every-dog-to-have-a-great-national-dog-day)
+- [Bath time 😁](https://news.puppy-snuggles.com/132005491/bath-time)
+- [Freyja watching a horror movie with dad. She has the cutest reactions.](https://news.puppy-snuggles.com/131480895/freyja-watching-a-horror-movie-with-dad-she-has-the-cutest-reactions)
+- [Biscuit says, “have a good weekend!”](https://news.puppy-snuggles.com/124451181/biscuit-says-have-a-good-weekend)
 <!-- PUPPY-SNUGGLES-NEWS:END -->
 
 ## Reddit
